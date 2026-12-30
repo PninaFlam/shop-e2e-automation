@@ -78,3 +78,7 @@ Page Object Model, with dependencies in one direction: `tests` -> `flows` -> `pa
   sub-total includes the extra cost.
 - Quantity stays 1, because the threshold is calculated per item.
 - The random seed of the variants is written to the report.
+
+## AI code review
+
+The review of the AI-generated code is in [ReadMeAIBugs.md](ReadMeAIBugs.md).
