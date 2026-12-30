@@ -28,6 +28,11 @@ def settings() -> Settings:
 
 
 @pytest.fixture(scope="session")
+def browser_type_launch_args(browser_type_launch_args: dict, settings: Settings) -> dict:
+    return {**browser_type_launch_args, "headless": settings.headless}
+
+
+@pytest.fixture(scope="session")
 def signed_in_context(browser: Browser, settings: Settings) -> Iterator[BrowserContext]:
     """One sign-in per run. Tracing starts later, so the password is never recorded."""
     context = browser.new_context(locale=settings.locale)
